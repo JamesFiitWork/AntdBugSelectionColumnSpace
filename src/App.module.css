@@ -1,0 +1,7 @@
+.demoTable :global(.ant-table-selection-column) {
+  visibility: collapse;
+}
+
+.demoTable :global(.ant-table-selection-col) {
+  visibility: collapse;
+}
